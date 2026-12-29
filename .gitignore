@@ -1,0 +1,5 @@
+# Power company figures compiled by the Cuba_FSI project: no license, so not republished here.
+data/une/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
